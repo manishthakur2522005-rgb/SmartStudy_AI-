@@ -1,0 +1,9 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
+venv/
+chroma_db/
+.streamlit/secrets.toml
+secrets.toml
+__pycache__/
+.env
+app_backup.py
